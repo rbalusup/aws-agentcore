@@ -13,3 +13,4 @@ wheels/
 
 .idea/
 .vscode/
+.bedrock_agentcore
